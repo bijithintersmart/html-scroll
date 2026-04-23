@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinematic Shorts Expander</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section class="app-shell" aria-label="Cinematic video editor portfolio hero">
+      <nav class="site-nav" aria-label="Portfolio navigation">
+        <a href="#top" class="brand">Aarav Cuts</a>
+        <div class="nav-actions">
+          <button id="scrollModeToggle" class="mode-toggle" type="button" aria-pressed="false">
+            Scroll expand
+          </button>
+          <a href="#about" class="nav-link">About</a>
+        </div>
+      </nav>
+
+      <div class="stage" id="top">
+        <div class="ambient-copy" aria-hidden="true">
+          <span>Drag to expand</span>
+          <strong>Reels to cinema</strong>
+        </div>
+
+        <article id="videoWrapper" class="video-card" aria-label="Expandable cinematic video">
+          <video
+            id="video"
+            class="video-surface"
+            src="public/video/video.mp4"
+            playsinline
+            muted
+            loop
+            preload="auto"
+            aria-label="Street-level night footage"
+          ></video>
+
+          <div class="video-overlay" aria-hidden="true"></div>
+
+          <header class="video-top-ui">
+            <div class="chip-row">
+              <span id="modeChip" class="chip chip-strong">Reels</span>
+              <span class="chip">Portfolio</span>
+            </div>
+          </header>
+
+          <div class="video-bottom-ui">
+            <div class="meta-copy">
+              <p class="eyebrow">Video editor portfolio</p>
+              <h1 class="title">Short-form edits shaped into cinematic stories</h1>
+            </div>
+          </div>
+
+          <button id="playBtn" class="play-button" type="button" aria-label="Play video">
+            <span class="play-icon" aria-hidden="true"></span>
+          </button>
+
+          <button id="dragHandle" class="drag-handle" type="button" aria-label="Drag horizontally to resize video">
+            <span class="drag-grip" aria-hidden="true">
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </article>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section">
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <section id="about" class="about-section" aria-labelledby="about-title">
+      <div class="about-inner">
+        <p class="section-kicker">About me</p>
+        <h2 id="about-title">I edit reels, brand films, and creator videos with a cinematic rhythm.</h2>
+        <p>
+          I help creators, founders, and real estate brands turn raw footage into polished videos that feel premium, fast, and emotionally clear. My work focuses on pacing, clean transitions, sound design, color, and story structure so every cut feels intentional.
+        </p>
+
+        <div class="about-grid" aria-label="Editing strengths">
+          <article>
+            <span>01</span>
+            <h3>Reels and shorts</h3>
+            <p>High-retention edits for Instagram, YouTube Shorts, and TikTok with sharp hooks and smooth momentum.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Cinematic edits</h3>
+            <p>Color, ambience, music timing, and transitions built for premium portfolios, properties, and lifestyle films.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Brand storytelling</h3>
+            <p>Clean narrative edits that make services, products, and personal brands feel clear, modern, and memorable.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
